@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Outil – DEV HACKERS EXTRACTOR</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#7cc7ff">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700;800&family=Manrope:wght@500;700&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="nav">
+    <a class="brand" href="index.html"><img src="logo.svg" alt=""><span>DEV HACKERS<small>EXTRACTOR</small></span></a>
+    <a class="btn small" href="index.html">Accueil</a>
+  </header>
+<main class="tool">
+  <h1>Extrais le code d’un site</h1>
+  <p class="lead">Colle l’adresse d’un site : je sépare son HTML, son CSS et son JavaScript pour que tu puisses l’étudier.</p>
+  <form id="form">
+    <input id="url" type="text" inputmode="url" placeholder="exemple.com" aria-label="Adresse du site" autocomplete="off">
+    <button type="submit" class="btn">Extraire</button>
+  </form>
+  <p id="status" class="status" role="status"></p>
+
+  <section id="result" hidden>
+    <div class="tabs" id="tabs"></div>
+    <div class="actions">
+      <button id="copy" type="button">Copier</button>
+      <button id="dl" type="button">Télécharger</button>
+    </div>
+    <pre id="code" tabindex="0"></pre>
+  </section>
+
+  <p class="note">À utiliser pour apprendre et t’inspirer. Ne republie pas le code d’un autre sans son accord. Les sites entièrement construits en JavaScript n’affichent presque rien : leur contenu est créé après le chargement.</p>
+</main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
