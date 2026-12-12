@@ -2,7 +2,7 @@ const http = require('http'), https = require('https'), fs = require('fs'), path
 const dns = require('dns').promises, net = require('net');
 const PORT = process.env.PORT || 3000;
 const PUB = path.join(__dirname, 'public');
-const MIME = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8' };
+const MIME = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.ico': 'image/x-icon' };
 const MAX_BYTES = 2 * 1024 * 1024;
 
 /* Limite simple : 40 demandes par minute et par visiteur */
